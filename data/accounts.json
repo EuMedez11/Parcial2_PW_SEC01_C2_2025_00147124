@@ -1,0 +1,58 @@
+[
+    {
+        "id": "1",
+        "name": "Carlos Pérez",
+        "gender": "male",
+        "balance": 1200.50,
+        "isActive": true,
+        "email": "carlos.perez@example.com"
+    },
+    {
+        "id": "2",
+        "name": "María López",
+        "gender": "female",
+        "balance": 2500.00,
+        "isActive": false,
+        "email": "maria.lopez@example.com"
+    },
+    {
+        "id": "3",
+        "name": "Juan García",
+        "gender": "male",
+        "balance": 310.75,
+        "isActive": true,
+        "email": "juan.garcia@example.com"
+    },
+    {
+        "id": "4",
+        "name": "Ana Morales",
+        "gender": "female",
+        "balance": 980.00,
+        "isActive": true,
+        "email": "ana.morales@example.com"
+    },
+    {
+        "id": "5",
+        "name": "Luis Torres",
+        "gender": "male",
+        "balance": 150.25,
+        "isActive": false,
+        "email": "luis.torres@example.com"
+    },
+    {
+        "id": "6",
+        "name": "Sofía Hernández",
+        "gender": "female",
+        "balance": 4300.00,
+        "isActive": true,
+        "email": "sofia.hernandez@example.com"
+    },
+    {
+        "id": "7",
+        "name": "Diego Ramos",
+        "gender": "male",
+        "balance": 75.00,
+        "isActive": true,
+        "email": "diego.ramos@example.com"
+    }
+]
