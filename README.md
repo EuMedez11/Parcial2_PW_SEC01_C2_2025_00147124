@@ -2,8 +2,12 @@
 Nombre:Emily Eunice Orellana Mendez
 carnet:00147124
 Seccion: 01
-prueva de las url
+prueba de las url
+
 http://localhost:3130/cuentas
+
 http://localhost:3130/cuentas
+
 http://localhost:3130/cuentas?queryParam=female
+
 http://localhost:3130/cuentasBalance
